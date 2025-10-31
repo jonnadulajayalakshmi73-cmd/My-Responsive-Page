@@ -1,0 +1,45 @@
+html, body{
+    margin: 0;
+    height: 100%;
+}
+header{
+    height: 50px;
+    background: linear-gradient(90deg,purple,blue);
+    color: white;
+}
+footer{
+    height: 30px;
+    line-height: 30px;
+    background: linear-gradient(90deg,yellow,violet);
+    color: white;
+    font-size: 8pt;
+    text-align: center;
+}
+section{
+    height: calc(100% - 80px);
+}
+header nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header nav .logo{
+    font-size: 12pt;
+    font-weight: bold;
+    padding-left: 15px;
+}
+header nav ul{
+     display: flex;
+    list-style: none;
+}
+header nav ul li{
+    margin: 0 15px;
+}
+header nav .menu{
+    display: none ;
+}
+/*responsiveness*/
+@media(max-width: 768px){
+    
+    }
+}
